@@ -4,5 +4,7 @@ if (instance_number(objItems) > 1) {
 }
 
 hasCrowbar = false;
-hasTrumpet = false;
+hasMallard = false;
 hasDoorKey = false;
+hasMusicSheet = true;
+hasDeskkey = true;

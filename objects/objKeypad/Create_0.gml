@@ -23,6 +23,7 @@ press = function(_dir) {
     if (correct) {
         giveReward();
     } else {
+		audio_play_sound(AudioWrong, 1, false);
 		tryAgain = true;
         input = []; // try again loser
     }

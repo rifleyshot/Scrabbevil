@@ -20,7 +20,7 @@ if (_hor != 0 || _ver != 0) {
     dir = _dir;
 // footsteps loop and have a random pitch range to add some variation in sound
     if (!audio_is_playing(footsteps)) {
-        audio_play_sound(footsteps, 1, true, 1, 0, random_range(0.8, 1.3));
+        audio_play_sound(footsteps, 1, false, 1, 0, random_range(0.9, 1.2));
     }
 } else {
     audio_stop_sound(footsteps);
@@ -34,6 +34,7 @@ if (tile != noone && point_distance(x, y, tile.x +16, tile.y +16) < 48) {
 // pick up tile and place it in your inventory
 if (target != noone && keyboard_check_pressed(ord("E"))) {
     if (target.playerSet && objInventory.addLetter(target.letter)) {
+		audio_play_sound(tilePick, 1, false);
 		objBoard.removePiece(target);
         instance_destroy(target);
         target = noone;
@@ -52,4 +53,5 @@ if (room == roomScrabble) && (keyboard_check_pressed(ord("Q"))) {
 		 
         if (objBoard.placePiece(_col, _row, _letter, true) != noone) {
             objInventory.removeLetter();
+			audio_play_sound(tilePlace, 1, false, 1, 0, random_range(0.8, 1.1));
 		}}}

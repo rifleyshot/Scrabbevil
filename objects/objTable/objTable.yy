@@ -6,8 +6,8 @@
   "name":"objTable",
   "overriddenProperties":[],
   "parent":{
-    "name":"Scrabbevil",
-    "path":"Scrabbevil.yyp",
+    "name":"MainRoom",
+    "path":"folders/MainRoom.yy",
   },
   "parentObjectId":null,
   "persistent":false,

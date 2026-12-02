@@ -1,3 +1,4 @@
 hintText = "";
 hintTimer = 0;
-broken = false;
+broken = global.paintingBroken;
+brokenReady = global.paintingReady;

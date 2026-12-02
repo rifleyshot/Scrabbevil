@@ -1,6 +1,6 @@
 for (var c = 0; c < cols; c++) {
     for (var r = 0; r < rows; r++) {
-        draw_set_color((c + r) mod 2 == 0 ? c_white : c_white);
+        draw_set_color((c + r) mod 2 == 0 ? $26323A : $26323A);
 
         var _x = boardX1 + c * cellSize;
         var _y = boardY1 + r * cellSize;

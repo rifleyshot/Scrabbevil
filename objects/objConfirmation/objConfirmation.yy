@@ -10,8 +10,8 @@
   "name":"objConfirmation",
   "overriddenProperties":[],
   "parent":{
-    "name":"Scrabbevil",
-    "path":"Scrabbevil.yyp",
+    "name":"Scrabble",
+    "path":"folders/Scrabble.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sprPlaceholder",
-    "path":"sprites/sprPlaceholder/sprPlaceholder.yy",
+    "name":"guesssign",
+    "path":"sprites/guesssign/guesssign.yy",
   },
   "spriteMaskId":null,
   "visible":true,

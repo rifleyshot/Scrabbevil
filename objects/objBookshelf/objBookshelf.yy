@@ -10,8 +10,8 @@
   "name":"objBookshelf",
   "overriddenProperties":[],
   "parent":{
-    "name":"Scrabbevil",
-    "path":"Scrabbevil.yyp",
+    "name":"MainRoom",
+    "path":"folders/MainRoom.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -32,8 +32,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sprPlaceholder",
-    "path":"sprites/sprPlaceholder/sprPlaceholder.yy",
+    "name":"sprBookshelf",
+    "path":"sprites/sprBookshelf/sprBookshelf.yy",
   },
   "spriteMaskId":null,
   "visible":true,

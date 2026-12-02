@@ -10,8 +10,8 @@
   "name":"objScrabble",
   "overriddenProperties":[],
   "parent":{
-    "name":"Scrabbevil",
-    "path":"Scrabbevil.yyp",
+    "name":"Scrabble",
+    "path":"folders/Scrabble.yy",
   },
   "parentObjectId":null,
   "persistent":false,
