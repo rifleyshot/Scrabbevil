@@ -8,8 +8,8 @@
   "name":"objDesk",
   "overriddenProperties":[],
   "parent":{
-    "name":"Scrabbevil",
-    "path":"Scrabbevil.yyp",
+    "name":"MainRoom",
+    "path":"folders/MainRoom.yy",
   },
   "parentObjectId":null,
   "persistent":false,
@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sprDesk",
-    "path":"sprites/sprDesk/sprDesk.yy",
+    "name":"desk57",
+    "path":"sprites/desk57/desk57.yy",
   },
   "spriteMaskId":null,
   "visible":true,

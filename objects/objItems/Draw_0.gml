@@ -1,0 +1,10 @@
+var _x = 16;
+var _y = 60;
+var _scale = 1.5;
+var _spacing = 56; 
+if (hasCrowbar)    { draw_sprite_ext(invsprites, 1, _x, _y, _scale, _scale, 0, c_white, 1); _x += _spacing; }
+if (hasMusicSheet) { draw_sprite_ext(invsprites, 2, _x, _y, _scale, _scale, 0, c_white, 1); _x += _spacing; }
+if (hasDeskkey)        { draw_sprite_ext(invsprites, 3, _x, _y, _scale, _scale, 0, c_white, 1); _x += _spacing; }
+if (hasBook)       { draw_sprite_ext(invsprites, 4, _x, _y, _scale, _scale, 0, c_white, 1); _x += _spacing; }
+if (hasMallard)    { draw_sprite_ext(invsprites, 5, _x, _y, _scale, _scale, 0, c_white, 1); _x += _spacing; }
+if (hasQuill)      { draw_sprite_ext(invsprites, 6, _x, _y, _scale, _scale, 0, c_white, 1); _x += _spacing; }

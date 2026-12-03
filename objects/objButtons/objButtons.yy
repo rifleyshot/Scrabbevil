@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sprButton",
-    "path":"sprites/sprButton/sprButton.yy",
+    "name":"buttonkeypad",
+    "path":"sprites/buttonkeypad/buttonkeypad.yy",
   },
   "spriteMaskId":null,
   "visible":true,

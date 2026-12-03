@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sprShelves",
-    "path":"sprites/sprShelves/sprShelves.yy",
+    "name":"bookshelf",
+    "path":"sprites/bookshelf/bookshelf.yy",
   },
   "spriteMaskId":null,
   "visible":true,

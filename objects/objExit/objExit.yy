@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sprExit",
-    "path":"sprites/sprExit/sprExit.yy",
+    "name":"sprescape",
+    "path":"sprites/sprescape/sprescape.yy",
   },
   "spriteMaskId":null,
   "visible":true,

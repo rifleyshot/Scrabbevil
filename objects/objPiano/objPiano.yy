@@ -30,8 +30,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sprPiano",
-    "path":"sprites/sprPiano/sprPiano.yy",
+    "name":"piano",
+    "path":"sprites/piano/piano.yy",
   },
   "spriteMaskId":null,
   "visible":true,

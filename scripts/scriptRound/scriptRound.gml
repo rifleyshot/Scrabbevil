@@ -5,7 +5,7 @@ global.rounds = [
 		answer: "CROWBAR", aCol: 18, aRow: 6, adirectionx: 1, adirectiony: 0, gift: "hasCrowbar",
 		video: "Bluejay.mov"},
     { word: "CATACLYSM",  col: 19, row: 4, directionx: 1, directiony: 0,
-		answer: "MALLARD", aCol: 23, aRow: 1, adirectionx: 0, adirectiony: 1, gift: "hasMallard",
+		answer: "MALLARD", aCol: 24, aRow: 1, adirectionx: 0, adirectiony: 1, gift: "hasMallard",
 		video: "Bluejay.mov"},  
     { word: "EXECUTE",   col: 17, row: 13, directionx: 1, directiony: 0,
 		answer: "DOORKEY", aCol: 17, aRow: 9, adirectionx: 1, adirectiony: 0, gift: "hasDoorkey",

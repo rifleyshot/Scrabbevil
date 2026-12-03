@@ -1,0 +1,3 @@
+leaveText = "";
+leaveTimer = 0;
+

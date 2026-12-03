@@ -28,8 +28,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sprPuzzle",
-    "path":"sprites/sprPuzzle/sprPuzzle.yy",
+    "name":"chess",
+    "path":"sprites/chess/chess.yy",
   },
   "spriteMaskId":null,
   "visible":true,

@@ -28,6 +28,7 @@ function TransitionChangeRoom()
 	show_debug_message("fired");
 	ObjectPlayer.visible = false; // added all these because else they show thru the video due to their marked persistence, same with how it is for looking at walls
     ObjectPlayer.canMove = false;
+	objItems.visible = false;
 	objInventory.visible = false;
     if (!instance_exists(objVideoPlayer)) instance_create_depth(0, 0, -99, objVideoPlayer);
     objVideoPlayer.PlayVideo(global.videoTarget); // and this

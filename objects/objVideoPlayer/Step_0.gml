@@ -9,5 +9,6 @@ if ((started && _status == video_status_closed))
     playing = false;
 	ObjectPlayer.visible = true;
 	objInventory.visible = true;
+	objItems.visible = true;
     TransitionPlaceSequence(global.videoTypeIn);
 }

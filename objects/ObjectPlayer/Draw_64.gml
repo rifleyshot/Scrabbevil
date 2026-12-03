@@ -1,4 +1,4 @@
-if (place_meeting(x, y, objView)) {
+if (place_meeting(x, y, objView)) || (place_meeting(x, y, objEscape))  {
 draw_set_font(tileFont);
 draw_set_color(c_white);
 draw_set_halign(fa_center);

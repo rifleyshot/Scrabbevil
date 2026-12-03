@@ -11,8 +11,8 @@ draw_set_valign(fa_middle);
 /// @DnDHash : 2D554E8B
 /// @DnDArgument : "x" "1100"
 /// @DnDArgument : "y" "408"
-/// @DnDArgument : "caption" ""WASD/Arrows to move\n E to interact\n Currently no final visual\n assets are added.\n Inventory is not visually\n implemented but will \nshow in output/debug.""
-draw_text(1100, 408, string("WASD/Arrows to move\n E to interact\n Currently no final visual\n assets are added.\n Inventory is not visually\n implemented but will \nshow in output/debug.") + "");
+/// @DnDArgument : "caption" ""WASD/Arrows to move\n E to interact\n Q to place \n Left Click in First Person""
+draw_text(1100, 408, string("WASD/Arrows to move\n E to interact\n Q to place \n Left Click in First Person") + "");
 
 /// @DnDAction : YoYo Games.Drawing.Set_Alignment
 /// @DnDVersion : 1.1

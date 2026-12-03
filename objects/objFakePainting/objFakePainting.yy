@@ -33,8 +33,8 @@
   "resourceVersion":"2.0",
   "solid":false,
   "spriteId":{
-    "name":"sprPlaceholder",
-    "path":"sprites/sprPlaceholder/sprPlaceholder.yy",
+    "name":"sprunbroken",
+    "path":"sprites/sprunbroken/sprunbroken.yy",
   },
   "spriteMaskId":null,
   "visible":true,
